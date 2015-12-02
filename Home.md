@@ -1,7 +1,7 @@
 # incipit
-This framework is created for init a new web standard project.
-GRUNT and SCSS frontend based.
-PHP and MySQL backend base.
+This framework is created for init a new web project.
+* GULP and SCSS frontend based.
+* PHP and MySQL backend base.
 
 > **incipit**
 > *ìn·ci·pit*
