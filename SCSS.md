@@ -57,4 +57,4 @@ Describe with a sentence what kind of style there is and list the macro features
 * **/pattern/** - styles that describe that skeleton of the layouts, like the structure or the typography
 * **/vendor/** - styles from vendors
 
-* style.scss - import all in this order: module - vendor - pattern - component - layout
+* **style.scss** - import all in this order: module - vendor - pattern - component - layout
