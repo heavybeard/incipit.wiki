@@ -1,22 +1,27 @@
-# Architecture
-`::ROOT`
-`├── gulp`
-`│   ├── task`
-`│   │   ├── base`
-`│   │   │   ├── compileStyle.js`
-`│   │   │   ├── concatScript.js`
-`│   │   │   ├── optimizeImage.js`
-`│   │   │   └── uglifyScript.js`
-`│   │   ├── useful`
-`│   │   │   ├── clean.js`
-`│   │   │   └── watch.js`
-`│   │   ├── default.js`
-`│   │   ├── dev.js`
-`│   │   └── dist.js`
-`│   └── config.js`
-`├── node_modules`
-`│   ├── module 1`
-`│   ├── ...`
-`│   └── module n`
-`├── package.json`
-`└── gulpfile.js`
+### Architecture
+
+```
+::ROOT/source/style
+├── component
+│   ├── _component-1.scss
+│   ├── ...
+│   └── _component-n.scss
+├── layout
+│   ├── _layout-1.scss
+│   ├── ...
+│   └── _layout-n.scss
+├── module
+│   ├── _module-1.scss
+│   ├── ...
+│   └── _module-n.scss
+├── pattern
+│   ├── _pattern-1.scss
+│   ├── ...
+│   └── _pattern-n.scss
+├── vendor
+│   ├── _vendor-1.scss
+│   ├── ...
+│   └── _vendor-n.scss
+├── .scss-lint.yml
+└── style.scss
+```
