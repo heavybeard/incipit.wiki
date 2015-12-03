@@ -28,7 +28,7 @@
 ## File
 
 ### Divide stuff
-Don't use the same file for styling different stuff: **divide them in more files**.
+Don't use the same file for styling different stuff: **divide them in multiple files**.
 ```
 component
 ├── _button.scss
