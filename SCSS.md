@@ -1,5 +1,4 @@
-### Architecture
-
+## Architecture
 ```
 ::ROOT/source/style
 ├── component
@@ -24,4 +23,29 @@
 │   └── _vendor-n.scss
 ├── .scss-lint.yml
 └── style.scss
+```
+
+## File
+
+### Divide stuff
+Don't use the same file for styling different stuff, but **divide them in more files**.
+```
+component
+├── _button.scss
+├── _icon.scss
+├── ...
+```
+
+### Describe it
+Describe with a sentence what kind of style there is and list the macro features.
+```
+//
+// EXAMPLE
+// Short description about the file contents
+//
+// - list
+// - the macro feature
+// - that you find here
+// ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
 ```
