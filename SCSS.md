@@ -54,7 +54,6 @@ Describe with a sentence what kind of style there is and list the macro features
 * **/components/** - styles that describe a component of the site, like an icon or a button
 * **/layout/** - styles that describe a layout with exception respect default, like a different color for a single page
 * **/module/** - a list of variables, mixins or extends useful for compiling styles, like font and colors
-* **/pattern/** - styles that describe that skeleton of the layouts, like the structure or the typography
+* **/pattern/** - styles that describe that skeleton of the layouts, like the structure or the typography 
 * **/vendor/** - styles from vendors
-
 * **style.scss** - import all in this order: module - vendor - pattern - component - layout
