@@ -9,7 +9,7 @@ In Windows you can find the file in this path `C:\Windows\System32\drivers\etc\h
 ### Vhost in Web Server
 In Windows with XAMPP you can find the file in this path `C:\xampp\apache\conf\extra\httpd-vhosts.conf `
 ```
-## HEAVYBEARD
+## WEBPROJECT
 <VirtualHost www.webproject.dom:80>
     DocumentRoot "C:/xampp/htdocs/webprojectfolder/dist/public_html"
     ServerName www.webproject.dom
@@ -23,7 +23,7 @@ In Windows with XAMPP you can find the file in this path `C:\xampp\apache\conf\e
     DocumentRoot "C:/xampp/htdocs/webprojectfolder/dist/public_html"
     ServerName webproject.dom
     ServerAlias webproject.dom
-    <Directory "C:/xampp/htdocs/websitefolder/dist/public_html">
+    <Directory "C:/xampp/htdocs/webprojectfolder/dist/public_html">
         Order allow,deny
         Allow from all
     </Directory>
